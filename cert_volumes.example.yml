@@ -1,0 +1,4 @@
+services:
+  caddy:
+    volumes:
+      - /etc/ssl/example.com:/certs/example.com:ro
